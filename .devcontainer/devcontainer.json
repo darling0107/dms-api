@@ -1,0 +1,20 @@
+{
+  "name": "Spring Boot DevContainer",
+
+  "dockerComposeFile": [
+    "docker-compose.yml"
+  ],
+
+  "service": "app_dev",
+
+  "workspaceFolder": "/workspace",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  }
+}

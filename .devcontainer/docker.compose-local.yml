@@ -1,0 +1,4 @@
+services:
+  app_dev:
+    post:
+    - "8080:8080"
